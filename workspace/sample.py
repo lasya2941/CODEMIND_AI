@@ -1,0 +1,24 @@
+from typing import List, Union
+
+Number = Union[int, float]
+
+
+def divide(a: Number, b: Number) -> float:
+    """Divide two numbers with zero-division validation."""
+    if b == 0:
+        raise ZeroDivisionError("division by zero")
+        
+    return a / b
+
+
+def greet(name: str) -> None:
+    """Print a greeting message."""
+    print("Hello", name)
+
+
+def calculate_average(numbers: List[Number]) -> float:
+    """Calculate the average of a list of numbers with empty list validation."""
+    if not numbers:
+        raise ValueError("cannot calculate average of an empty list")
+    
+    return sum(numbers) / len(numbers)

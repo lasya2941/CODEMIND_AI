@@ -1,0 +1,12 @@
+{
+    "books": [
+        {
+            "isbn": "B101",
+            "title": "Python Programming",
+            "author": "Guido van Rossum",
+            "total_copies": 5,
+            "available_copies": 5
+        }
+    ],
+    "members": []
+}
